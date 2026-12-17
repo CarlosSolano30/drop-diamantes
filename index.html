@@ -3,70 +3,123 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Drop Diamantes - Recarga de Diamantes Segura</title>
-<meta name="description" content="Recarga diamantes para tu juego favorito de forma segura, rapida y con tu ID. Pago con Nequi y Bre-B en Colombia.">
+<title>Drop Diamantes - Recarga Diamantes Segura</title>
+<meta name="description" content="Recarga diamantes para tu juego favorito. Seguro, rapido y en pesos colombianos. Solo con tu ID.">
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#0f0f1a;color:white;text-align:center}
-header{padding:40px 20px;background:linear-gradient(180deg,#7b2ff7,#2a0a5e)}
-h1{font-size:32px;margin:0}
-h1 span{color:#00e5ff}
-p{color:#ddd}
-.btn{background:#00e5ff;color:#000;padding:15px 30px;border-radius:30px;font-weight:bold;text-decoration:none;display:inline-block;margin-top:15px;font-size:18px}
-.card{background:#1c1c2e;margin:15px;padding:20px;border-radius:15px;max-width:400px;margin-left:auto;margin-right:auto}
-.card h3{margin:0;color:#00e5ff}
-.price{font-size:26px;font-weight:bold;margin:10px 0}
-.grid{padding:20px}
-.benefits{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:10px}
-.benefits div{background:#222244;padding:12px 18px;border-radius:20px}
-footer{padding:20px;font-size:12px;color:#aaa}
-footer a{color:#aaa;margin:0 8px}
-input{padding:12px;width:80%;max-width:300px;border-radius:10px;border:none;margin-top:10px;text-align:center;font-size:16px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#0b0b18;color:white;text-align:center}
+header{background:linear-gradient(180deg,#6a1b9a,#1a0033);padding:30px 15px 20px}
+.logo{font-size:28px;font-weight:900;letter-spacing:1px}
+.logo span{color:#00e5ff}
+.badge{background:#ffcc00;color:#000;padding:6px 14px;border-radius:20px;font-weight:bold;font-size:13px;display:inline-block;margin:10px 0}
+.hero-title{font-size:32px;font-weight:900;line-height:1.1;margin:10px 0}
+.hero-title span{color:#00e5ff}
+.hero-sub{color:#ddd;font-size:15px}
+.search-box{background:white;border-radius:30px;padding:5px;display:flex;max-width:420px;margin:18px auto}
+.search-box input{flex:1;border:none;outline:none;padding:12px;border-radius:30px;font-size:15px;text-align:center}
+.search-box button{background:#00e5ff;border:none;padding:12px 18px;border-radius:25px;font-weight:bold}
+.section{padding:22px 14px;max-width:500px;margin:auto}
+.section h2{font-size:22px;text-align:left;margin-bottom:12px}
+.card{background:#1e1e32;border:1px solid #33335a;border-radius:16px;padding:16px;margin-bottom:14px;text-align:left;display:flex;justify-content:space-between;align-items:center}
+.card-left h3{margin:0;font-size:18px}
+.card-left p{margin:4px 0;color:#aaa;font-size:13px}
+.card-left .stars{color:#ffcc00}
+.price{font-size:20px;font-weight:900;color:#00e5ff}
+.btn{background:#00e5ff;color:#000;padding:10px 18px;border-radius:25px;font-weight:bold;text-decoration:none;display:inline-block;font-size:14px}
+.btn-yellow{background:#ffcc00;color:#000;padding:14px 28px;border-radius:30px;font-weight:900;text-decoration:none;display:inline-block;font-size:16px}
+.roulette{background:linear-gradient(180deg,#ff9800,#ff5722);border-radius:20px;padding:20px;margin:10px 0}
+.roulette h2{margin:0}
+.wheel{width:140px;height:140px;background:white;border-radius:50%;margin:15px auto;display:flex;align-items:center;justify-content:center;font-size:50px;border:6px solid #ffd54f}
+.mission{background:#1e1e32;border-radius:16px;padding:16px;margin-bottom:12px;text-align:left}
+.mission b{color:#00e5ff}
+.sorteo{background:linear-gradient(180deg,#6a1b9a,#2a0a5e);border-radius:20px;padding:20px}
+.sorteo .big{font-size:36px;font-weight:900;color:#ffcc00}
+input.id{width:90%;max-width:380px;padding:14px;border-radius:12px;border:none;text-align:center;font-size:16px;margin:10px 0}
+.steps{background:#141428;border-radius:16px;padding:16px;text-align:left;font-size:14px;line-height:1.8}
+footer{padding:20px;font-size:12px;color:#888}
+footer a{color:#888;margin:0 6px;text-decoration:none}
 </style>
 </head>
 <body>
 
 <header>
-<h1>DROP <span>DIAMANTES</span></h1>
-<p>Recarga diamantes para tu juego favorito en minutos.<br>Solo con tu ID. Sin cuentas, sin contraseñas.</p>
+<div class="logo">DROP <span>DIAMANTES</span> 💎</div>
+<div class="badge">🔥 ¡OFERTA HOY! PRECIOS BAJOS</div>
+<h1 class="hero-title">NO DEJES QUE<br><span>SE CUREN</span></h1>
+<p class="hero-sub">Recarga diamantes en segundos.<br>Solo con tu ID, sin contraseñas.</p>
+<div class="search-box">
 <input type="text" placeholder="Escribe tu ID de jugador">
-<br>
-<a class="btn" href="https://booyahdrop.com">RECARGAR AHORA</a>
-<p style="font-size:13px">Pago seguro con Nequi y Bre-B en Colombia</p>
+<button>Buscar</button>
+</div>
+<p style="font-size:13px;color:#ccc">Pago con Nequi y Bre-B • Entrega en minutos</p>
 </header>
 
-<div class="benefits">
-<div>⚡ Entrega en minutos</div>
-<div>🔒 100% Seguro</div>
-<div>🇨🇴 Pago en pesos COP</div>
-<div>🎁 Ruleta y premios diarios</div>
+<div class="section">
+<h2>💎 Catálogo de Diamantes</h2>
+<p style="text-align:left;color:#aaa;font-size:13px">Precios bajos por lanzamiento. Elige tu paquete:</p>
+
+<div class="card"><div class="card-left"><h3>100 Diamantes</h3><p><span class="stars">★★★★★</span> Recarga instantánea</p></div><div style="text-align:right"><div class="price">$2.900</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div></div>
+
+<div class="card"><div class="card-left"><h3>310 Diamantes</h3><p><span class="stars">★★★★★</span> El más vendido</p></div><div style="text-align:right"><div class="price">$8.900</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div></div>
+
+<div class="card"><div class="card-left"><h3>520 Diamantes</h3><p><span class="stars">★★★★★</span> Recarga instantánea</p></div><div style="text-align:right"><div class="price">$14.900</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div></div>
+
+<div class="card"><div class="card-left"><h3>1060 Diamantes</h3><p><span class="stars">★★★★★</span> Mejor valor</p></div><div style="text-align:right"><div class="price">$28.900</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div></div>
+
+<div class="card"><div class="card-left"><h3>2180 Diamantes</h3><p><span class="stars">★★★★★</span> Para rushear con todo</p></div><div style="text-align:right"><div class="price">$59.900</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div></div>
+
+<div class="card" style="border:2px solid #ffcc00"><div class="card-left"><h3>5600 Diamantes 🔥</h3><p><span class="stars">★★★★★</span> Paquete PRO - Ahorra más</p></div><div style="text-align:right"><div class="price">$139.900</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div></div>
 </div>
 
-<div class="grid">
-<h2>Elige tu paquete</h2>
-
-<div class="card"><h3>100 Diamantes</h3><div class="price">$ 3.900 COP</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div>
-<div class="card"><h3>310 Diamantes</h3><div class="price">$ 10.900 COP</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div>
-<div class="card"><h3>520 Diamantes</h3><div class="price">$ 17.900 COP</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div>
-<div class="card"><h3>1060 Diamantes</h3><div class="price">$ 34.900 COP</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div>
-<div class="card"><h3>2180 Diamantes</h3><div class="price">$ 69.900 COP</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div>
-<div class="card"><h3>5600 Diamantes</h3><div class="price">$ 169.900 COP</div><a class="btn" href="https://booyahdrop.com">Recargar</a></div>
+<div class="section">
+<div class="roulette">
+<h2>🎡 RULETA DE LA SUERTE</h2>
+<p>Gira gratis todos los días y gana fichas y diamantes</p>
+<div class="wheel">🎡</div>
+<a class="btn-yellow" href="https://booyahdrop.com">GIRAR AHORA - GRATIS</a>
+<p style="font-size:12px;margin-top:10px">1 giro gratis al día • Sin recarga mínima</p>
+</div>
 </div>
 
-<div style="padding:20px">
-<h2>¿Cómo funciona?</h2>
-<p>1. Escribe tu ID de jugador<br>2. Elige tu paquete<br>3. Paga con Nequi o Bre-B<br>4. Recibe tus diamantes en minutos</p>
+<div class="section">
+<h2>🎯 Misiones Diarias</h2>
+<div class="mission"><b>✅ Misión 1:</b> Síguenos en TikTok y gana 50 fichas<br><a class="btn" href="https://booyahdrop.com" style="margin-top:8px">Completar</a></div>
+<div class="mission"><b>✅ Misión 2:</b> Invita a un amigo y gana 100 fichas<br><a class="btn" href="https://booyahdrop.com" style="margin-top:8px">Completar</a></div>
+<div class="mission"><b>✅ Misión 3:</b> Recarga hoy y gana el doble de fichas<br><a class="btn" href="https://booyahdrop.com" style="margin-top:8px">Completar</a></div>
 </div>
 
-<div style="padding:20px">
-<h2>Preguntas frecuentes</h2>
-<p><b>¿Necesito mi contraseña?</b><br>No, solo tu ID de jugador.</p>
-<p><b>¿Cuánto tarda?</b><br>La mayoría de recargas llegan en menos de 5 minutos.</p>
-<p><b>¿Es seguro?</b><br>Sí, usamos pagos verificados y no guardamos contraseñas.</p>
+<div class="section">
+<div class="sorteo">
+<h2>🎁 SORTEO SEMANAL</h2>
+<div class="big">1.166 DIAMANTES</div>
+<p>Participa gratis con tu primera recarga de la semana.<br>El ganador se anuncia en vivo cada domingo.</p>
+<input class="id" type="text" placeholder="Tu ID para participar">
+<br><a class="btn-yellow" href="https://booyahdrop.com">PARTICIPAR GRATIS</a>
+</div>
+</div>
+
+<div class="section">
+<h2>⚡ ¿Cómo recargar?</h2>
+<div class="steps">
+<b>1.</b> Escribe tu ID de jugador<br>
+<b>2.</b> Elige tu paquete de diamantes<br>
+<b>3.</b> Paga con Nequi o Bre-B<br>
+<b>4.</b> Recibe tus diamantes en menos de 5 minutos
+</div>
+</div>
+
+<div class="section">
+<h2>❓ Preguntas frecuentes</h2>
+<div class="steps">
+<b>¿Necesito mi contraseña?</b><br>No, solo tu ID. Nunca te pedimos contraseña.<br><br>
+<b>¿Cuánto tarda?</b><br>La mayoría llega en menos de 5 minutos.<br><br>
+<b>¿Es seguro?</b><br>Sí, pago verificado y soporte por WhatsApp.
+</div>
 </div>
 
 <footer>
 <a href="#">Política de Privacidad</a> | <a href="#">Términos y Condiciones</a> | <a href="#">Contacto</a>
-<br><br>© 2026 Drop Diamantes - Todos los derechos reservados<br>Este sitio no está afiliado a ningún editor de videojuegos.
+<br><br>© 2026 Drop Diamantes - Todos los derechos reservados<br>Este sitio no está afiliado a ningún editor de videojuegos.<br>Los diamantes son moneda virtual para uso en juego.
 </footer>
 
 </body>
